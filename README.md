@@ -35,3 +35,9 @@ PORT=49332 node scripts/preview.mjs
 当前正式域名未配置，不输出虚构canonical或站点地图。域名确定后，可在保留的本地原工程通过`ZX_SITE_ORIGIN`生成域名元数据与sitemap，再同步新的静态产物。部署后还需检查HTTPS、缓存、重定向与分享抓取。
 
 项目内容区分历史个人自述、共同协作、团队成果、方案、原型、软件验证与真实经营结果；截图与代码节选不等于全部业务已验证。本地审查不代表真实用户指标、全面无障碍认证或第三方材料权利保证。本仓库未授予整站、人物照片或第三方材料的开源再授权。
+
+## 维护与反馈
+
+- 本仓库是可本地预览的作品集静态备份；当前账户首页对应的正式作品集仓库是 [`michalflowers245-alt.github.io`](https://github.com/michalflowers245-alt/michalflowers245-alt.github.io)。本仓库不是该站部署源。
+- 维护记录见 [CHANGELOG.md](CHANGELOG.md)，提交边界见 [CONTRIBUTING.md](CONTRIBUTING.md)，维护参考见 [DESIGN_REFERENCES.md](DESIGN_REFERENCES.md)。
+- [提交问题或更正](https://github.com/michalflowers245-alt/portfolio-site-backup/issues)。涉及人物照片、个人经历或第三方作品的修改，先核对来源和公开范围。
