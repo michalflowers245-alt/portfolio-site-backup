@@ -41,3 +41,7 @@ PORT=49332 node scripts/preview.mjs
 - 本仓库是可本地预览的作品集静态备份；当前账户首页对应的正式作品集仓库是 [`michalflowers245-alt.github.io`](https://github.com/michalflowers245-alt/michalflowers245-alt.github.io)。本仓库不是该站部署源。
 - 维护记录见 [CHANGELOG.md](CHANGELOG.md)，提交边界见 [CONTRIBUTING.md](CONTRIBUTING.md)，维护参考见 [DESIGN_REFERENCES.md](DESIGN_REFERENCES.md)。
 - [提交问题或更正](https://github.com/michalflowers245-alt/portfolio-site-backup/issues)。涉及人物照片、个人经历或第三方作品的修改，先核对来源和公开范围。
+
+## 当前备份素材复核（2026-12-08）
+
+公开的 `dist/` 仍包含个人肖像、活动照片、项目界面截图、案例证据及可能出现的第三方品牌内容。它们不受 MIT 源码许可覆盖。此次没有逐张确认人物同意、项目/客户材料公开范围或第三方图片权利；该备份仍可从 GitHub 下载。核实这些权限前，不要将素材单独复用或再授权；如发现没有公开权利，应在后续静态备份中移除或替换对应素材。本次只补充范围说明，没有改成片或图片。
